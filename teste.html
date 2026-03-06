@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheesGuy Lofi Store</title>
+    <!-- Fonte Retro -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CSS GERAL --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'VT323', monospace;
+            min-height: 100vh;
+            background-color: #1a1e32;
+            background-image: url('./imagens/background.gif'); /* GIF de Chuva no Ônibus */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #e0e0e0;
+        }
+
+        /* Overlay escuro para dar contraste no texto */
+        .overlay {
+            background: rgba(18, 22, 41, 0.7); /* Filtro azulado escuro */
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Tipografia */
+        h1 {
+            font-size: 4.5rem;
+            text-shadow: 4px 4px 0px #000;
+            margin-bottom: 5px;
+            color: #fff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 1.6rem;
+            color: #81d4fa;
+            margin-bottom: 4rem;
+            text-shadow: 2px 2px 0px #000;
+            background: rgba(0,0,0,0.6);
+            padding: 5px 15px;
+            border-radius: 4px;
+        }
+
+        /* Grid de Produtos */
+        .products-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        /* O Cartão do Produto (Glassmorphism) */
+        .card {
+            background: rgba(30, 36, 60, 0.85); /* Fundo semi-transparente */
+            border: 2px solid #4a5d85;
+            border-radius: 12px;
+            width: 300px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            backdrop-filter: blur(8px); /* Efeito de vidro borrado */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efeito ao passar o mouse */
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #81d4fa;
+            box-shadow: 0 0 20px rgba(129, 212, 250, 0.3);
+        }
+
+        /* Imagem do Produto */
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 2px solid #1a1e32;
+            margin-bottom: 1.2rem;
+            /* IMPORTANTE: Mantém o pixel art nítido */
+            image-rendering: pixelated; 
+        }
+
+        .card h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            text-align: center;
+            color: #fff;
+            text-shadow: 2px 2px 0 #000;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            color: #81d4fa; /* Ciano Neon */
+            font-weight: bold;
+            margin-top: auto;
+            text-shadow: 1px 1px 0 #000;
+            border-top: 1px dashed #4a5d85;
+            width: 100%;
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        /* Botão simulado de comprar */
+        .btn-buy {
+            margin-top: 15px;
+            padding: 8px 20px;
+            background: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            font-family: 'VT323', monospace;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-buy:hover {
+            background: #fff;
+            color: #000;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+        <h1>CheesGuy Store</h1>
+        <p class="subtitle">Equipamentos Lofi para Devs Noturnos</p>
+
+        <div class="products-grid">
+            
+            <!-- PRODUTO 1 (MP3) -->
+            <div class="card">
+                <img src="./imagens/mp3.png" alt="MP3 Player">
+                <h2>Pixel Player</h2>
+                <div class="price">R$ 289,90</div>
+                <button class="btn-buy">ADICIONAR</button>
+            </div>
+
+            <!-- PRODUTO 2 (HEADSET) -->
+            <div class="card">
+                <img src="./imagens/headset.png" alt="Headset">
+                <h2>Acoustic Rain</h2>
+                <div class="price">R$ 459,90</div>
+                <button class="btn-buy">ADICIONAR</button>
+            </div>
+
+            <!-- PRODUTO 3 (TECLADO) -->
+            <div class="card">
+                <img src="./imagens/teclado.png" alt="Teclado">
+                <h2>Retro Mech Key</h2>
+                <div class="price">R$ 699,00</div>
+                <button class="btn-buy">ADICIONAR</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
